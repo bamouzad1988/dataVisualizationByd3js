@@ -4,7 +4,7 @@ import "./index.css";
 export default function Layout() {
   return (
     <>
-      <nav className="flex gap-4 justify-center bg-amber-800 py-4">
+      <nav className="flex gap-4 justify-center bg-amber-800 py-4 [&>a]:bg-amber-600 [&>a]:p-2 [&>a]:rounded [&>a]:hover:bg-amber-200 [&>a]:transition-all [&>a]:duration-200">
         <Link className="" to="/">
           Home
         </Link>
