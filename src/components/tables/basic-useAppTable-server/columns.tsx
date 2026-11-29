@@ -1,6 +1,5 @@
 import { createAppColumnHelper } from "../../../hooks/table/useTableContext";
 
-
 export interface IFakeUsers {
   id: number;
   name: string;
@@ -24,7 +23,7 @@ export interface IFakeUsers {
     bs: string;
   };
 }
-// eslint-disable-next-line @typescript-eslint/no-unused-vars
+
 export default function columns() {
   const columnHelper = createAppColumnHelper<IFakeUsers>();
   return columnHelper.columns([
